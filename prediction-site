@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Game</title>
+</head>
+<body style="text-align:center; font-family:sans-serif; background:black; color:white;">
+
+<h1>🎯 Small Big Game</h1>
+
+<button onclick="play('small')" style="padding:15px;">Small</button>
+<button onclick="play('big')" style="padding:15px;">Big</button>
+
+<h2 id="result"></h2>
+
+<script>
+function play(choice){
+let n = Math.floor(Math.random()*10);
+let r = n<=4 ? 'small':'big';
+
+document.getElementById("result").innerHTML =
+"Number: "+n+" → " + (choice==r ? "🎉 Win":"❌ Lose");
+}
+</script>
+
+</body>
+</html>
